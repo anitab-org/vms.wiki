@@ -10,7 +10,7 @@ A primary goal of Systers is to be inclusive to the largest number of contributo
 
 See the full [Code of Conduct](https://github.com/systers/vms/blob/master/code_of_conduct.md) and the [Reporting Guidelines](https://github.com/systers/vms/blob/master/reporting_guidelines.md).
 
-## VMS!
+## VMS
 
 Systers has many volunteers and potential volunteers that offer their skills, time and commitment to our vision. This Volunteer Management System will be particularly useful for volunteer coordinators, volunteer sign-up, tracking hours, and reporting.
 
