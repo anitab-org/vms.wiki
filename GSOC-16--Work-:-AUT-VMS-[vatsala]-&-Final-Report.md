@@ -1,3 +1,5 @@
+[Final Report](#final-report)  
+
 Wiki Page for description of GSOC work for Systers Volunteer Management System
 
 ***
@@ -54,3 +56,72 @@ Detailed documents recording reductions - [unit](https://docs.google.com/spreads
 * Local Browserstack integration has been setup for my fork of VMS using username and local access key for my account. For the main project, these need to be updated to use the Systers account. Also, the desired capabilities need to be updated as per requirements and the results of the tests need to be recorded. If these tests are to be run automatically, Browserstack needs to be integrated with travis.
 * Coverage report needs to be inspected to find out which lines are being missed and then tests should be expanded to address relevant lines.
 
+# Final Report
+
+### Overview
+Systers Volunteer Management System is in a state of active development, with frequent contributions from new sources. However there was no testing system in place to monitor the changes being proposed to the project.
+The existing tests were housed in a different repository, brittle in nature, required significant amount of changes to follow up even a minute change in the UI and took up a lot of time to execute.
+
+Along with these, there was a need to increase test coverage and variety (unit, functional, database) in general and to integrate the framework with tools like travis and browserstack.
+
+### Accomplishments
+I completed the following tasks as per what I had initially proposed - 
+* Fixed and updated all tests as per the changes done in VMS over the past year
+* Integrated tests with  travis
+* Increased coverage and variety for tests
+* Found new bugs in the project
+* Analyzed and made a list of all possible missing tests
+* Added new selenium functional tests
+* Extended existing unit tests and added new ones
+* Added new database checks to tests
+* Setup local integration of test with browserstack  
+
+Apart from these, I worked on the following additional features as I felt they were crucial enhancements -
+* Migrated entire test architecture to follow page object model design
+* Reduced time and duplication for tests
+
+Detailed work with links to PR list, weekly reports, blogs and more - Completed features
+
+### Challenges
+* Integrating tests with VMS and travis. They were in a different repository and hadn't been updated with the changes over the past year
+* Redesigning the test architecture after around 160 tests had already been written. I had to identify all possible bits of reusable code as well as data, break all existing pages into elements, rewrite all the tests to use those new elements and take care that I do not break the tests or forget some, while migrating the entire system. Also, there wasn't a lot of documentation and tutorials available for tests in python conforming to page object model design
+* Catching upto proposed timelines as I also became busy with a few tasks which I hadn't initially proposed
+* Hunting for test situations which hadn't been covered across unit and selenium functional tests
+### Take-Aways
+* Learnt about design patterns and how to incorporate them effectively
+* Learnt more about testing frameworks, Django's internal testing support and in great depth about selenium webdriver
+* Familiarized myself with  new tools - Travis, Coverage and Browserstack. I hadn't worked with any of these before
+* Working with amazing mentors and contributing to open source
+* Making new friends
+* Tremendous boost in confidence
+
+### Questions
+1. How was the experience with Systers Org in GSOC 2016?
+- Enjoyable and really enriching. I have written more about it below
+
+2. Was the time plan unmanageable? Did the project make you spend more hours than expected?
+- No, what I had initially proposed did not take up a lot of time. I had sort of a clear approach for the proposed tasks. However, it was the additional stuff that demanded significant time, effort and research on my part.
+
+3. What all did you learn? 
+- Loads of technical stuff. I have mentioned these in takeaways.
+
+4. Why did you choose this project?
+- I had never worked with automated testing before and was largely unaware of the practices involved. I felt this was a good opportunity to learn. Also, I applied for VMS in specific as I understood the importance of the project in itself and the urgent need to test it as it is being actively developed.
+
+5. The things that you would like to change in the next round to make it better? 
+-  Initially, mentors for many projects were unclear and they were getting shuffled, which was causing a bit of confusion. Also, we had just one hangout session with other students working on automated testing and their mentors. More sessions (say on a monthly basis) with all fellow students and mentors would be really cool. It gives a great platform to connect, update each other about the work done and discuss ideas/common doubts etc.
+
+6. Would you like to mentor in GCI'16? 
+- Definitely! I look forward to staying involved with the project
+
+7. What would you like to advice next year mentees?
+- Explore projects as per your interests and start early. Try to contribute as many patches as you can but without compromising on their quality. Also, be honest about your commitments and interact with your mentors regularly. Do not shy away from asking for help if you are stuck.
+
+8. What were the things that you didn’t like about your mentor(s)?
+- I had a rather good experience, so can't add much here. I think though that having multiple mentors helped and in future too, it might be better to assign 2-3 mentors per student.
+  
+
+### Overall Experience
+My experience with Systers began before the GSOC period itself, as a contributor to the development of the Volunteer Management System. Before I got involved with VMS, I neither knew what Django or selenium webdriver was. Also, as a newbie to open source I was unfamiliar with git and it was via contributions to VMS that I became more comfortable with version control. The contribution and application phase itself had helped me learn a lot and the entire summer that followed was just an icing on the cake. 
+
+I could not have done this without the support of my mentors - Tapasweni Pathak and Nidhi Makhijani. Thank you for keeping me motivated and guiding me all along! I intend and hope to stay involved with the project and help newcomers the same way I was supported.
