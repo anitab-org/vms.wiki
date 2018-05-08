@@ -4,13 +4,13 @@
 
 | Days      | Hours (IST) | Meeting          | Tool       |
 | --------- | ----------- | -------          | -----      |
-| Monday    |         |Scrum(5:00PM),      | Slack, TBD |
-| Tuesday   | TBD         |                  | Slack, TBD |
-| Wednesday | TBD         |                  | Slack, TBD |
-| Thursday  | TBD         | Team Meeting | Zoom, Slack |
-| Friday    | TBD         |         | Slack, TBD |
-| Saturday  | TBD         |         | Slack, TBD |
-| Sunday    | TBD         |         | Slack, TBD |
+| Monday    |    10:00AM - 3:00PM     |Scrum(5:00PM),      | Slack, TBD |
+| Tuesday   | 10:00AM - 3:00PM        |                  | Slack, TBD |
+| Wednesday | 10:00AM - 3:00PM         |                  | Slack, TBD |
+| Thursday  | 10:00AM - 3:00PM         | Team Meeting | Zoom, Slack |
+| Friday    | 10:00AM - 3:00PM |         | Slack, TBD |
+| Saturday  | 10:00AM - 5:00PM        |         | Slack, TBD |
+| Sunday    | 10:00AM - 5:00PM          |         | Slack, TBD |
 
 ## Short Bio
 Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Programmer, Mathematics Enthusiast
