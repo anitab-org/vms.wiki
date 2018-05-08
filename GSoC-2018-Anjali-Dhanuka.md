@@ -16,6 +16,6 @@
 Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Programmer, Mathematics Enthusiast
 
 ## Profile Links
-[Gmail](anjalidhanuka99@gmail.com)| My Blog |[Github](https://github.com/anjali-dhanuka) | GSoC 2018 Proposal- VMS | GSoc 2018 Finalized Timeline
+[Gmail](anjalidhanuka99@gmail.com) | My Blog |[Github](https://github.com/anjali-dhanuka) | GSoC 2018 Proposal- VMS | GSoc 2018 Finalized Timeline
 
 # Detailed Report (includes meeting minutes, idea discussions etc)
