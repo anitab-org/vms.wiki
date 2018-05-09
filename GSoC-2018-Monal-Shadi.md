@@ -1,0 +1,96 @@
+# Monal Shadi
+
+## Work Hours
+
+| Days      | Hours (IST)       | Meeting                                      | Tool       |
+| --------- | -----------       | -------                                      | -----      |
+| Monday    | 11:00AM - 6:00PM  | Scrum(9:30PM), Weekly Meeting (10:30PM)      | Slack, Zoom, Hangouts |
+| Tuesday   | 11:00AM - 6:00PM  | N/A                                          | Slack |
+| Wednesday | 11:00AM - 6:00PM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
+| Thursday  | 11:00AM - 6:00PM  | 1:1 with Prachi (10:00PM)                    | Zoom, Slack |
+| Friday    | 11:00AM - 6:00PM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
+| Saturday  | 11:00AM - 6:00PM  | All Teams Meeting                            | Slack, Zoom |
+| Sunday    | 11:00AM - 6:00PM  | N/A                                          | Slack |
+
+## Short Bio
+Undergraduate Student at IIIT Vadodara (2016-2020). FOSS believer | Developer | Programming enthusiast | Designer | Gamer.
+
+## Profile Links
+[Gmail](monalshadi16@gmail.com) | [My Blog](https://medium.com/@monalshadi) | [Github](https://github.com/Monal5031) | [GSoC 2018 Proposal - Infrastrucure/Automation](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/6409872143810560_1522090183_Systers_GSoC_Proposal.pdf?Expires=1525960755&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=CnXfTUZg0kw5Nky8yVuL8WHshJ0Mmx3Lm9VZzxUbeF5PSesbBgJqgLlkVyn32WX6xVh0zPwAyAnrqxsLfdYd3y%2FhBLPBWP61JNlTZVQ6SZkTwUhyzAQjjI0Pc8OHE6wiVM6MS5HmG5%2BwYyT3fQUMYwR3f%2B2bpKTrKFfLpYf6AYlR9YtxJAUsWTBAg354zAUsQhz0axUX2n5fE9MEoKve96cogHLQ9V0H0KhgftTKzPIhYzyKiMVmqmvH9HP0n03Ps4AFdrLsLhlJ24Q%2B6MOlkx8J9djJxLuGACjx81kgItaBTTLJ1O8m2kUfjTppn7Q9shCR2Inj2YrPlm8y2Y3GNg%3D%3D) | [GSoc 2018 Finalized Timeline](https://github.com/systers/vms/wiki/GSoC-2018-Monal-Shadi)
+
+# [Detailed Report (includes meeting minutes, idea discussions etc)](https://docs.google.com/document/d/1jzxkKRWs9WrUgwpD6b1gttoHPDX0Q49hKfRiazWAFnM/edit?usp=sharing)
+
+### Weekly Status Report for Week 1 (Community Bonding)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Interacted with my Project Manager, Mentors and project partner, got to know more about them.
+1. Attended Infra-web kick off meeting, community sessions.
+
+**What issues or roadblocks have you encountered this week?**
+
+None technical just College Exams.
+ 
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Create wiki report for GSoC 2018
+1. Publish first Blog Post.
+1. Attend meetings with Project Managers, Mentors, other project teams.
+1. Prepare definite workflow and timeline for GSoC coding period.
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
+***
+
+
+### Weekly Status Report for Week 2 (Community Bonding)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Published my first blog post for GSoC 2018.
+1. Created Wiki report for GSoC 2018.
+1. Attended meeting with my project mentors to discuss on timeline for GSoC (7 weeks done)
+1. Attended community open sessions, GSoC happy hour.
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+ 
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Complete the remaining timeline
+1. Meet with other project team to discuss about consistent pep8 enforcement across all repos.
+1. Attend team meetings to complete remaining things and set everything up for GSoC coding period.
+
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
+***
