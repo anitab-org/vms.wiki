@@ -6,7 +6,7 @@
 | --------- | ----------- | -------          | -----      |
 | Monday    |    10:00AM - 4:30PM     |Scrum(5:00PM),      | Slack, TBD |
 | Tuesday   | 10:00AM - 4:30PM        |                  | Slack, TBD |
-| Wednesday | 10:00AM - 4:30PM         |                  | Slack, TBD |
+| Wednesday | 10:00AM - 4:30PM         |  Weekly Meeting                | Slack, TBD |
 | Thursday  | 10:00AM - 4:30PM         | Team Meeting | Zoom, Slack |
 | Friday    | 10:00AM - 4:30PM |         | Slack, TBD |
 | Saturday  | 10:00AM - 4:30PM        |         | Slack, TBD |
