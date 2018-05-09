@@ -4,8 +4,8 @@
 
 | Days      | Hours (IST) | Meeting          | Tool       |
 | --------- | ----------- | -------          | -----      |
-| Monday    |    10:00AM - 4:30PM     |Scrum(9:30PM),      | Slack, TBD |
-| Tuesday   | 10:00AM - 4:30PM        |                  | Slack, TBD |
+| Monday    |    10:00AM - 4:30PM     |Scrum(9:30PM), 1:1 meet with Ayush      | Slack, TBD |
+| Tuesday   | 10:00AM - 4:30PM        | 1:1 meet with Abhishek                 | Slack, TBD |
 | Wednesday | 10:00AM - 4:30PM         |  Weekly Meeting, Scrum(9:30PM)               | Slack, TBD |
 | Thursday  | 10:00AM - 4:30PM         | Team Meeting | Zoom, Slack |
 | Friday    | 10:00AM - 4:30PM |Scrum(9:30PM)         | Slack, TBD |
