@@ -10,7 +10,7 @@
 | Thursday  | 10:00AM - 4:30PM         | Team Meeting | Zoom, Slack |
 | Friday    | 10:00AM - 4:30PM |Scrum(9:30PM)         | Slack, TBD |
 | Saturday  | 10:00AM - 4:30PM        |         | Slack, TBD |
-| Sunday    | 10:00AM - 4:30PM          |         | Slack, TBD |
+| Sunday    | 10:00AM - 4:30PM          | 1:1 meet with Kamakshi        | Slack, TBD |
 
 ## Short Bio
 Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Programmer, Mathematics Enthusiast
