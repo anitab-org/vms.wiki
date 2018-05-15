@@ -45,10 +45,10 @@ Is further assistance necessary to resolve existing issues?
 N/A
 
 What do you plan to accomplish next week?
-complete issues for first coding week
-Attend all 1:1s
-Publish Blog for community bonding period
-cleaning up the repository
+1. complete issues for first coding week
+2. Attend all 1:1s
+3. Publish Blog for community bonding period
+4. cleaning up the repository
 
 How does your progress compare to your project schedule?
 In Time
