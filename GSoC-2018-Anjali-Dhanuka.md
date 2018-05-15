@@ -36,7 +36,6 @@ Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Program
 2. Lack of communication with infra-web students
 
 **Have they been resolved, and if so, how?**<br>
-Yes, I was coming home then.
 Proper discussion with infra students is still needed
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br>
