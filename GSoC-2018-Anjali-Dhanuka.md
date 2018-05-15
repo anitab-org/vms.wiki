@@ -20,16 +20,16 @@ Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Program
 
 # Detailed Report (includes meeting minutes, idea discussions etc)
 ### Weekly Status Report for Week 3 (Community Bonding - Last Week)
-1.Attended VMS Weekly Meeting(9th May 2018)
-2.1:1 Meeting with Kamakshi(13th May 2018)
-3.Attended VMS Team Building session(13th May 2018)
-4.Cleaning up the repository
-5.Documentation of enhancements
-6.1:1 Meeting with Abhishek
-7.1:1 Meeting with Ayush
-8.Published my first blog
-9.Attended GSoC Happy Hours(11 May 2018)
-10.Completed suggested changes in PRs
+1. Attended VMS Weekly Meeting(9th May 2018)
+2. 1:1 Meeting with Kamakshi(13th May 2018)
+3. Attended VMS Team Building session(13th May 2018)
+4. Cleaning up the repository
+5. Documentation of enhancements
+6. 1:1 Meeting with Abhishek
+7. 1:1 Meeting with Ayush
+8. Published my first blog
+9. Attended GSoC Happy Hours(11 May 2018)
+10. Completed suggested changes in PRs
 
 What issues or roadblocks have you encountered this week?
 Packing, Travelling
