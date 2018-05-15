@@ -19,7 +19,7 @@ Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Program
 [Gmail](anjalidhanuka99@gmail.com) | [My Blog](https://medium.com/@anjalidhanuka99/journey-to-gsoc18-efb29b8d7df0) | [Github](https://github.com/anjali-dhanuka) | [GSoC 2018 Proposal- VMS](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/6207797994192896_1522162193_Systers_2018_GSoC_Student_Application_5.pdf?Expires=1525876416&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=HAJrZxLBU074t%2Br5XAgAbsueiEwt0oNCeTeBwXNMvfKCzPqpFOtpAWqhpWvAv%2BB60OW4bsQBXvhZDoVMUgiPjuD2vXdDgGFDJPVbreOJ9ssMl1pmFxq23k%2FVf8bapBnLfoXKGDKLwHT3QiErUhqEdXYzze5YRCdiX%2Bri8P1KHTTqSbRxTyGXWwPozmT8QUgq6gydqXWD4xIuoMYbU9D7dYK5DBQScZBWVw9vkQtYptbq%2B9ChgErGgc6Ktu8nz4uvlGTMcKLuBjXTWwBm%2BujuGr82T0xyqg6A8e6kxz8RugOcB%2BQlipklPEzPvMFQNqlyFZ3xOUPh3djQdF3B6nHUJg%3D%3D) | [GSoc 2018 Finalized Timeline](https://github.com/systers/vms/wiki/GSoC-2018-Anjali-Dhanuka)
 
 # Detailed Report (includes meeting minutes, idea discussions etc)
-## Weekly Status Report for Week 3 (Community Bonding - Last Week)
+### Weekly Status Report for Week 3 (Community Bonding - Last Week)
 What issues or roadblocks have you encountered this week?
 
 
