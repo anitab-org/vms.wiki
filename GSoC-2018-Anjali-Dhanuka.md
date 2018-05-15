@@ -39,7 +39,7 @@ Undergraduate Student at IIT Roorkee(2016-2021). Open Source Enthusiast, Program
 Yes, I was coming home then.
 Proper discussion with infra students is still needed
 
-**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**<br>
 N/A
 
 **Is further assistance necessary to resolve existing issues?**<br>
