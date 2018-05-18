@@ -94,3 +94,49 @@ N/A
 In Time
 
 ***
+
+
+### Weekly Status Report for Week 3 (Community Bonding)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed the selenium issue with vms and its compatibility with firefox 47+ versions. (10th May 2018)
+1. Attended 1:1 meeting with Prachi (10th May 2018).
+1. Studied about working of selenium locally and on automated environments like travis.
+1. Attended GSoC Happy Hour. (11th May 2018)
+1. Attended Mentor-Student meeting with Pavan and Naman. (12th May 2018)
+1. Finalized on the remaining timeline for GSoC with mentors. (12th May 2018)
+1. Discussed aspects of pep8 standardization and selenium testing with mentors. (12th May 2018)
+1. Attended infra team building session. (13th May 2018)
+1. Got issues to work on for 1st week of Coding Period. (13th May 2018)
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+ 
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Complete the issues assigned to me for 1st week of Coding Period.
+1. Attend vms weekly meeting to discuss on the pep8 standardization.
+1. Publish week-1 blog for Coding Period of GSoC.
+1. Update wiki report with activities of 1st weeek of Coding Period.
+1. Have more issues created and assigned for 2nd week.
+
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
+***
