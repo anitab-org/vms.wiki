@@ -4,7 +4,7 @@
 
 | Days      | Hours (IST) | Meeting          | Tool       |
 | --------- | ----------- | -------          | -----      |
-| Monday    |    10:00AM - 4:30PM     |Scrum(9:30PM), 1:1 meet with Ayush      | Slack, Zoom, Hangouts |
+| Monday    |    10:00AM - 4:30PM     |Scrum(9:30PM), 1:1 meet with Ayush, 1:1 Meeting with Kamakshi      | Slack, Zoom, Hangouts |
 | Tuesday   | 10:00AM - 4:30PM        | 1:1 meet with Abhishek                 | Slack, Zoom, Hangouts |
 | Wednesday | 10:00AM - 4:30PM         |  Weekly Meeting, Scrum(9:30PM)               | Slack, Zoom, Hangouts |
 | Thursday  | 10:00AM - 4:30PM         | Team Meeting | Zoom, Slack |
