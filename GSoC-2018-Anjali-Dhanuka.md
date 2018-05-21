@@ -53,7 +53,7 @@ N/A
 **How does your progress compare to your project schedule?**<br>
 In Time
 
-### Weekly Status Report for Week 4
+### Weekly Status Report for Week 4(Coding Period - First Week)
 **What have you accomplished this week (list specific items accomplished)?**
 
 1. Porting to Django 1.11
