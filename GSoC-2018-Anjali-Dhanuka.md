@@ -78,7 +78,7 @@ No
 
 **What do you plan to accomplish next week?**
 
-Next week, I will implement searches.
+Next week, I will implement searches along with writing tests for my old PRs .
 
 **How does your progress compare to your project schedule?**
 
