@@ -82,5 +82,5 @@ Next week, I will implement searches along with writing tests for my old PRs .
 
 **How does your progress compare to your project schedule?**
 
-On time
+In time
 
