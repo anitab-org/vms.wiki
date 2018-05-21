@@ -140,3 +140,49 @@ N/A
 In Time
 
 ***
+***
+
+
+
+### Weekly Status Report for Week 1 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed and sent PR for issue [vms#674](https://github.com/systers/vms/issues/674)
+1. Completed and sent PR for issue [vms#676](https://github.com/systers/vms/issues/676)
+1. Completed and sent PR for issue [postorius#18](https://github.com/systers/postorius/issues/18)
+1. Attended VMS weekly meeting to decide on certain overlapping aspects of projects.
+1. Attended GSoC happy hour.
+1. Attended Infra-web weekly team meeting.
+1. Attended Infra-web team building session.
+1. Submitted Blog for GSoC coding week 1.
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+ 
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Complete issues assigned to me for the next week.
+1. Update wiki report for 2nd week of coding phase.
+1. Write blog for 2nd week of coding phase.
+1. Attended weekly meetings, team building sessions, community sessions and gsoc happy hours.
+
+**How does your progress compare to your project schedule?**
+
+In Time
+
+***
