@@ -54,32 +54,32 @@ N/A
 In Time
 
 ### Weekly Status Report for Week 4
-What have you accomplished this week (list specific items accomplished)?
+**What have you accomplished this week (list specific items accomplished)?**
 
 Porting to Django 1.11
 Implementation of Js Standards in VMS
 
-What issues or roadblocks have you encountered this week?
+**What issues or roadblocks have you encountered this week?**
 
 Nothing
 
-Have they been resolved, and if so, how?
+**Have they been resolved, and if so, how?**
 
 N/A
 
-Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
 N/A
 
-Is further assistance necessary to resolve existing issues?
+**Is further assistance necessary to resolve existing issues?**
 
 No
 
-What do you plan to accomplish next week?
+**What do you plan to accomplish next week?**
 
 Next week, I will implement searches.
 
-How does your progress compare to your project schedule?
+**How does your progress compare to your project schedule?**
 
 On time
 
