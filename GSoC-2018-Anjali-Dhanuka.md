@@ -56,8 +56,9 @@ In Time
 ### Weekly Status Report for Week 4
 **What have you accomplished this week (list specific items accomplished)?**
 
-Porting to Django 1.11
-Implementation of Js Standards in VMS
+1. Porting to Django 1.11
+2. Implementation of Js Standards in VMS
+3. Clean up the repository
 
 **What issues or roadblocks have you encountered this week?**
 
