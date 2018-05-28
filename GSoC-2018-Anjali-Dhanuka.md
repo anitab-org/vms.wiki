@@ -84,3 +84,36 @@ Next week, I will implement searches along with writing tests for my old PRs .
 
 In time
 
+
+### Weekly Status Report for Week 5(Coding Period - Second Week)
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Blog for first week
+2. Validation of locations
+3. Cleaning up the repository
+
+**What issues or roadblocks have you encountered this week?**
+
+1. Clarity required in writing tests
+2. Mock-ups are required  
+3. Lack of proper discussion and tasks
+
+**Have they been resolved, and if so, how?**
+
+Not resolved
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes, they exist
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes
+
+**What do you plan to accomplish next week?**
+
+Week 3 and week 2 tasks
+
+**How does your progress compare to your project schedule?**
+
+Lagging behind
