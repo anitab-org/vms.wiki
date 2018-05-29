@@ -94,26 +94,26 @@ In time
 
 **What issues or roadblocks have you encountered this week?**
 
-1. Clarity required in writing tests
-2. Mock-ups are required  
-3. Lack of proper discussion and tasks
+N/A
 
 **Have they been resolved, and if so, how?**
 
-Not resolved
+N/A
 
 **Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
 
-Yes, they exist
+N/A
 
 **Is further assistance necessary to resolve existing issues?**
 
-Yes
+N/A
 
 **What do you plan to accomplish next week?**
 
-Week 3 and week 2 tasks
+Email Confirmation
+Forgot Password
+Drop downs add in cities
 
 **How does your progress compare to your project schedule?**
 
-Lagging behind
+On Time
