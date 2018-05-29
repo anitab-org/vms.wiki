@@ -110,9 +110,9 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-Email Confirmation
-Forgot Password
-Drop downs add in cities
+1. Email Confirmation
+2. Forgot Password
+3. Drop downs add in cities
 
 **How does your progress compare to your project schedule?**
 
