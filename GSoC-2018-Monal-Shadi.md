@@ -186,3 +186,42 @@ N/A
 In Time
 
 ***
+
+### Weekly Status Report for Week 2 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed writing tests and sent PR for Administrator app.
+1. Updated Tests according to python3 and django1.11 syntax
+1. Published Blog for week 2.
+1. Updated wiki report for week 2.
+
+**What issues or roadblocks have you encountered this week?**
+
+Nothing technical but was sick a bit.
+ 
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Write tests and send PR for Job and Event app.
+1. Write blog for week 3.
+1. Update wiki report for week 3.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+Backlog by 1 app.
+
+***
