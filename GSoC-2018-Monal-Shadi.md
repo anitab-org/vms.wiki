@@ -191,7 +191,7 @@ In Time
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-1. Completed writing tests and sent PR for Administrator app.
+1. Completed writing tests and sent PR for Administrator app [vms#695](https://github.com/systers/vms/pull/695).
 1. Updated Tests according to python3 and django1.11 syntax
 1. Published Blog for week 2.
 1. Updated wiki report for week 2.
