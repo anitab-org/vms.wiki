@@ -2,15 +2,15 @@
 
 ## Work Hours
 
-| Days      | Hours (IST)       | Meeting                                      | Tool       |
-| --------- | -----------       | -------                                      | -----      |
-| Monday    | 11:00AM - 6:00PM  | Scrum(9:30PM), Weekly Meeting (10:30PM)      | Slack, Zoom, Hangouts |
-| Tuesday   | 11:00AM - 6:00PM  | N/A                                          | Slack |
-| Wednesday | 11:00AM - 6:00PM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
-| Thursday  | 11:00AM - 6:00PM  | 1:1 with Prachi (10:00PM)                    | Zoom, Slack |
-| Friday    | 11:00AM - 6:00PM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
-| Saturday  | 11:00AM - 6:00PM  | All Teams Meeting                            | Slack, Zoom |
-| Sunday    | 11:00AM - 6:00PM  | N/A                                          | Slack |
+| Days      | Hours (IST)        | Meeting                                      | Tool       |
+| --------- | -----------        | -------                                      | -----      |
+| Monday    | 08:00PM - 04:00AM  | Scrum(9:30PM                                 | Slack, Zoom, Hangouts |
+| Tuesday   | 08:00PM - 04:00AM  | N/A                                          | Slack |
+| Wednesday | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
+| Thursday  | 08:00PM - 04:00AM  | 1:1 with Prachi (10:00PM)                    | Zoom, Slack |
+| Friday    | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
+| Saturday  | 08:00PM - 04:00AM  | All Teams Meeting                            | Slack, Zoom |
+| Sunday    | 08:00PM - 04:00AM  | Weekly Meeting (06:30PM)                     | Slack |
 
 ## Short Bio
 Undergraduate Student at IIIT Vadodara (2016-2020). FOSS believer | Developer | Programming enthusiast | Designer | Gamer.
