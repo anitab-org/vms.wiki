@@ -214,7 +214,7 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-1. Get more issues assigned for next week.
+7031. Get more issues assigned for next week.
 1. Write tests and send PR for Job and Event app.
 1. Write blog for week 3.
 1. Update wiki report for week 3.
@@ -223,5 +223,43 @@ N/A
 **How does your progress compare to your project schedule?**
 
 Backlog by 1 app.
+
+***
+
+### Weekly Status Report for Week 3 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed writing tests and sent PR for Job app [vms#703](https://github.com/systers/vms/pull/703).
+1. Completed writing tests and sent PR for Event app [vms#707](https://github.com/systers/vms/pull/707)
+1. Attended vms weekly meeting.
+
+**What issues or roadblocks have you encountered this week?**
+
+Technically: there were some breakages while writing tests.
+ 
+**Have they been resolved, and if so, how?**
+
+Debugging the project.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No, I've identified the issue and can resolve instantly if caused in future.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Write tests and send PR for next 2 apps.
+1. Write blog for week 3 and 4.
+1. Update wiki report for week 4.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+Backlog by 1 app, as per schedule had to complete 4 apps in 2 weeks but I've completed 3.
 
 ***
