@@ -117,3 +117,40 @@ N/A
 **How does your progress compare to your project schedule?**
 
 On Time
+
+### Weekly Status Report for Week 6(Coding Period - Third Week)
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Blog for second week
+2. Validation of locations 
+3. Cleaning up the repository
+4. Password forgot implementation
+5. Email Confirmation
+6. Validation of organizations
+
+**What issues or roadblocks have you encountered this week?**
+
+Faced problems in implementation of dependency search
+
+**Have they been resolved, and if so, how?**
+
+Yes
+Previously I was working with respect to Modelform, but now saw that the form is an Html form instead.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Dependency search implementation
+2. Notification for volunteers
+
+**How does your progress compare to your project schedule?**
+
+On Time
+
