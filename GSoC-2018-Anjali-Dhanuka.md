@@ -154,3 +154,48 @@ N/A
 
 On Time
 
+### Weekly Status Report for Week 7(Coding Period - Fourth Week)
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Blog for third week
+2. Implement Dependency search on country, city and states 
+3. Cleaning up the repository
+4. Integration of unlisted and listed organizations in 1 model and email notification for 
+5. Email notification for volunteers on cancelling and assignment of shift
+6. Email Notification for volunteers if their organization is rejected by admin
+7. 1:1 with Kamakshi
+8. 2 1:1s with Ayush
+9. Attended VMS weekly meeting
+10. Reviewed existing PRs
+11. Priority list of apps for writing tests
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Change the structure of VMS models accordingly to listen to Portal VMS Api 
+2. Blog post for the week 4 of coding period
+3. Implement some changes in previous blogs as suggested by community members
+4. Attend weekly meeting
+5. Start writing tests for the enhancements implemented
+6. Plan 1:1s with mentors
+7. Review more PRs and clean repository
+
+**How does your progress compare to your project schedule?**
+
+On Time
+
