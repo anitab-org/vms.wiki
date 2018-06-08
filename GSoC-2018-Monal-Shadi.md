@@ -4,7 +4,7 @@
 
 | Days      | Hours (IST)        | Meeting                                      | Tool       |
 | --------- | -----------        | -------                                      | -----      |
-| Monday    | 08:00PM - 04:00AM  | Scrum(9:30PM                                 | Slack, Zoom, Hangouts |
+| Monday    | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
 | Tuesday   | 08:00PM - 04:00AM  | N/A                                          | Slack |
 | Wednesday | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
 | Thursday  | 08:00PM - 04:00AM  | 1:1 with Prachi (10:00PM)                    | Zoom, Slack |
@@ -261,5 +261,48 @@ No.
 **How does your progress compare to your project schedule?**
 
 Backlog by 1 app, as per schedule had to complete 4 apps in 2 weeks but I've completed 3.
+
+***
+
+
+### Weekly Status Report for Week 4 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed writing tests and sent PR for Organization app [vms#](https://github.com/systers/vms/pull/).
+1. Completed writing tests and sent PR for Authorization app [vms#707](https://github.com/systers/vms/pull/707)
+1. Attended vms weekly meeting.
+1. Attended Community Open session.
+1. Updated PRs with requested changes.
+1. Prepared presentation for Code Style Standardization using coala.
+
+**What issues or roadblocks have you encountered this week?**
+
+Technically: there were some breakages while writing tests.
+ 
+**Have they been resolved, and if so, how?**
+
+Debugging the project and googling.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No, I've identified the issue and can resolve instantly if caused in future.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Write tests and send PR for next 2 apps.
+1. Start with code style standardization using coala.
+1. Write blog for week 4.
+1. Update wiki report for week 5.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time.
 
 ***
