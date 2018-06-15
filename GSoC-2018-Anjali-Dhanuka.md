@@ -231,13 +231,13 @@ N/A
 
 **What do you plan to accomplish next week?**
 
-1.Write tests for the PRs 
-2. Blog post for the week 5 of coding period
-3. Report Generation Functionality
-4. Attend weekly meeting
-5. Start writing tests for the enhancements implemented
-6. Plan 1:1s with mentors
-7. Review more PRs and clean repository
+1. Write tests for the PRs<br> 
+2. Blog post for the week 5 of coding period<br>
+3. Report Generation Functionality<br>
+4. Attend weekly meeting<br>
+5. Start writing tests for the enhancements implemented<br>
+6. Plan 1:1s with mentors<br>
+7. Review more PRs and clean repository<br>
 
 **How does your progress compare to your project schedule?**
 
