@@ -199,3 +199,46 @@ N/A
 
 On Time
 
+### Weekly Status Report for Week 8(Coding Period - Fifth Week)
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Blog for fourth week
+2. Added description field in events
+3. Demo for phase 1
+4. Reviewed Monal's PRs
+5. Rewrite blog 1, blog 2, blog 3
+6. Reporting Functionality discussed
+7. 1:1 with Kamakshi
+8. 1:1 with Abhishek
+9. Attended VMS weekly meeting
+10. Made changes in existing PRs
+
+**What issues or roadblocks have you encountered this week?**
+
+N/A
+
+**Have they been resolved, and if so, how?**
+
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1.Write tests for the PRs 
+2. Blog post for the week 5 of coding period
+3. Report Generation Functionality
+4. Attend weekly meeting
+5. Start writing tests for the enhancements implemented
+6. Plan 1:1s with mentors
+7. Review more PRs and clean repository
+
+**How does your progress compare to your project schedule?**
+
+On Time
