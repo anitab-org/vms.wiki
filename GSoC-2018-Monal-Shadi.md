@@ -264,12 +264,11 @@ Backlog by 1 app, as per schedule had to complete 4 apps in 2 weeks but I've com
 
 ***
 
-
 ### Weekly Status Report for Week 4 (Coding Phase)
 
 **What have you accomplished this week (list specific items accomplished)?**
 
-1. Completed writing tests and sent PR for Organization app [vms#](https://github.com/systers/vms/pull/).
+1. Completed writing tests and sent PR for Organization app [vms#710](https://github.com/systers/vms/pull/710).
 1. Completed writing tests and sent PR for Authorization app [vms#707](https://github.com/systers/vms/pull/707)
 1. Attended vms weekly meeting.
 1. Attended Community Open session.
@@ -297,6 +296,48 @@ No.
 1. Get more issues assigned for next week.
 1. Write tests and send PR for next 2 apps.
 1. Start with code style standardization using coala.
+1. Write blog for week 4.
+1. Update wiki report for week 5.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time.
+
+***
+
+### Weekly Status Report for Week 5 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed writing tests and sent PR for Registration app [vms#724](https://github.com/systers/vms/pull/724).
+1. Completed writing tests for Shift app locally (75%) [vms#](https://github.com/systers/vms/pull/)
+1. Attended Community Open session.
+1. Updated PRs with requested changes.
+1. Prepared presentation for Code Style Standardization using coala.
+1. Present coala ppt in Community Open Session
+
+**What issues or roadblocks have you encountered this week?**
+
+Yes, a few issues were raised in VMS's shift app previously unknown.
+ 
+**Have they been resolved, and if so, how?**
+
+Yes, some of them are fixed, just needed to change the wrapped function in vms app to use `**kwargs` rather than just using `volunteer_id`.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+1 issue still persists, I've made Anjali aware of the issue and she has found a solution for it and will be a making a Fix soon.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Write tests and send PR for next 2 apps, complete an extra app if possible.
+1. Have a meeting with my team to discuss my deliverables for future.
 1. Write blog for week 4.
 1. Update wiki report for week 5.
 1. Attend weekly meetings.
