@@ -311,7 +311,7 @@ In time.
 **What have you accomplished this week (list specific items accomplished)?**
 
 1. Completed writing tests and sent PR for Registration app [vms#724](https://github.com/systers/vms/pull/724).
-1. Completed writing tests for Shift app locally (75%) [vms#](https://github.com/systers/vms/pull/)
+1. Completed writing tests for Shift app locally (75%) [vms#726](https://github.com/systers/vms/pull/726)
 1. Attended Community Open session.
 1. Updated PRs with requested changes.
 1. Prepared presentation for Code Style Standardization using coala.
@@ -338,8 +338,55 @@ No.
 1. Get more issues assigned for next week.
 1. Write tests and send PR for next 2 apps, complete an extra app if possible.
 1. Have a meeting with my team to discuss my deliverables for future.
-1. Write blog for week 4.
-1. Update wiki report for week 5.
+1. Write blog for week 5.
+1. Update wiki report for week 6.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time.
+
+***
+
+### Weekly Status Report for Week 6 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Completed writing tests and sent PR for Home app [vms#733](https://github.com/systers/vms/pull/733).
+1. Completed writing tests and sent PR for VOlunteer app [vms#736](https://github.com/systers/vms/pull/736).
+1. Start completing Shift app with tests (10% left) [vms#726](https://github.com/systers/vms/pull/726)
+1. Write blog for week 5.
+1. Attended Community Open session.
+1. Attended VMS weekly meeting.
+1. Attend GSoC Happy Hour.
+1. Attend Infra web weekly meeting.
+1. Updated PRs with requested changes.
+1. Sent PR(s) for a few bug fixes in previous tests.
+1. Sent PR(s) for bugs in existing code of VMS.
+
+**What issues or roadblocks have you encountered this week?**
+
+Yes, a few issues were raised in VMS's shift app previously unknown.
+ 
+**Have they been resolved, and if so, how?**
+
+Yes, were some minor bugs raised due to python version bump to 3.6. Use `open` instead of `file`, modifying encoding formats.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Write test for POM app.
+1. Integrate flake8 in VMS and fix errors raised due to it.
+1. Write blog for week 6.
+1. Update wiki report for week 7.
 1. Attend weekly meetings.
 
 **How does your progress compare to your project schedule?**
