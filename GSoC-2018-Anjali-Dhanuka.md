@@ -257,7 +257,7 @@ On Time
 9.  Attended VMS weekly meeting
 10. Made changes in existing PRs
 11. Making a ordered list of tests to be written 
-**What issues or roadblocks have you encountered this week?**
+**What issues or roadblocks have you encountered this week?**<br>
 
 Delay due to lack of availability of mock-ups
 
