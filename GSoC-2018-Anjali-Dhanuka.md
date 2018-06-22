@@ -250,13 +250,13 @@ On Time
 2. Creation and confirmation of reports implemented
 3. Viewing of old reports added for administrator
 4. Reviewed Monal's PRs
-5. Deciding deliverables for the upcoming week
+5. Deciding deliverables for the upcoming week and ordered list of tests
 6. Cleaning up the repository
 7. 1:1 with Kamakshi
 8. Fixed existing issues reported by Monal
-9.  Attended VMS weekly meeting
+9. Attended VMS weekly meeting
 10. Made changes in existing PRs
-11. Making a ordered list of tests to be written<br>
+
 **What issues or roadblocks have you encountered this week?**<br>
 
 Delay due to lack of availability of mock-ups
