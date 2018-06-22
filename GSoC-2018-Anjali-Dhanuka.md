@@ -256,7 +256,7 @@ On Time
 8. Fixed existing issues reported by Monal
 9.  Attended VMS weekly meeting
 10. Made changes in existing PRs
-11. Making a ordered list of tests to be written 
+11. Making a ordered list of tests to be written<br>
 **What issues or roadblocks have you encountered this week?**<br>
 
 Delay due to lack of availability of mock-ups
