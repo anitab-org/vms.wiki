@@ -285,3 +285,44 @@ N/A
 **How does your progress compare to your project schedule?**
 
 On Time
+
+### Weekly Status Report for Week 9(Coding Period - Sixth Week)
+**What have you accomplished this week (list specific items accomplished)?**
+1. Blog for sixth week
+2. Attended weekly meeting
+3. 1:1 with Kamakshi, 1:1 with Ayush
+4. Added newcomer issues
+5. Proposing new enhancements and submitted mock-ups for the same
+6. Cleaning up the repository
+
+**What issues or roadblocks have you encountered this week?**<br>
+
+Some health issues
+
+**Have they been resolved, and if so, how?**
+
+Better
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Fixing all the tests for the PRs
+2. Search Implementation
+3. Log Hours issue 
+4. Removing nbsp issue
+5. Plan 1:1 meetings
+6. Create mock-ups for UI upgrade of VMS
+7. Discussion about Portal VMS API
+8. Report new issues and review existing PRs
+
+**How does your progress compare to your project schedule?**
+
+Lagging behind
+
