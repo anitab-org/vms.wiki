@@ -4,12 +4,12 @@
 
 | Days      | Hours (IST)        | Meeting                                      | Tool       |
 | --------- | -----------        | -------                                      | -----      |
-| Monday    | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
+| Monday    | 08:00PM - 04:00AM  | Scrum(9:30PM), Blog                          | Slack, Zoom, Hangouts |
 | Tuesday   | 08:00PM - 04:00AM  | N/A                                          | Slack |
-| Wednesday | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
+| Wednesday | 08:00PM - 04:00AM  | Scrum(9:30PM), VMS weekly meeting            | Slack, Zoom, Hangouts |
 | Thursday  | 08:00PM - 04:00AM  | 1:1 with Prachi (10:00PM)                    | Zoom, Slack |
-| Friday    | 08:00PM - 04:00AM  | Scrum(9:30PM)                                | Slack, Zoom, Hangouts |
-| Saturday  | 08:00PM - 04:00AM  | All Teams Meeting                            | Slack, Zoom |
+| Friday    | 08:00PM - 04:00AM  | Scrum(9:30PM), Happy Hours, Wiki report      | Slack, Zoom, Hangouts |
+| Saturday  | 08:00PM - 04:00AM  | Mentor-Student meeting                       | Slack, Zoom |
 | Sunday    | 08:00PM - 04:00AM  | Weekly Meeting (06:30PM)                     | Slack |
 
 ## Short Bio
@@ -387,6 +387,54 @@ No.
 1. Integrate flake8 in VMS and fix errors raised due to it.
 1. Write blog for week 6.
 1. Update wiki report for week 7.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time.
+
+***
+
+### Weekly Status Report for Week 7 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Made changes in existing tests required by POM app.
+1. Sent PR for integrating flake8 in VMS
+1. 
+1. Write blog for week 6.
+1. Attended Community Open session.
+1. Attended VMS weekly meeting.
+1. Attend GSoC Happy Hour.
+1. Attend Infra web weekly meeting.
+1. Updated PRs with requested changes.
+1. Sent PR(s) for a few bug fixes in previous tests.
+1. Sent PR(s) for bugs in existing code of VMS.
+
+**What issues or roadblocks have you encountered this week?**
+
+Resume upload part in volunteer app is still failing.
+ 
+**Have they been resolved, and if so, how?**
+
+No, I have tried a few solutions and workarounds but nothing seem to work.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes.
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Document automated testing in VMS
+1. Document tests which were needed by POM app and were already written.
+1. Document flake8 check in docs.
+1. Write blog for week 7.
+1. Update wiki report for week 8.
 1. Attend weekly meetings.
 
 **How does your progress compare to your project schedule?**
