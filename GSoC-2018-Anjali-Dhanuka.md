@@ -326,3 +326,92 @@ N/A
 
 Lagging behind
 
+### Weekly Status Report for Week 9(Coding Period - Sixth Week)
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Blog for fifth week
+2. Creation and confirmation of reports implemented
+3. Viewing of old reports added for administrator
+4. Reviewed Monal's PRs
+5. Deciding deliverables for the upcoming week and ordered list of tests
+6. Cleaning up the repository
+7. 1:1 with Kamakshi
+8. Fixed existing issues reported by Monal
+9. Attended VMS weekly meeting
+10. Made changes in existing PRs
+
+**What issues or roadblocks have you encountered this week?**<br>
+
+Delay due to lack of availability of mock-ups
+
+**Have they been resolved, and if so, how?**
+
+Yes
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. Write tests for the PRs<br> 
+2. Blog post for the week 6 of coding period<br>
+3. Report existing issues in VMS
+4. Attend weekly meeting<br>
+5. Plan 1:1s with mentors<br>
+6. Review more PRs and clean repository<br>
+
+**How does your progress compare to your project schedule?**
+
+On Time
+
+### Weekly Status Report for Week 10(Coding Period - Sixth Week)
+**What have you accomplished this week (list specific items accomplished)?**
+1. Blog for 9th week
+2. Attended weekly meeting
+3. 1:1 with Kamakshi, 1:1 with Abhishek
+4. Event, Job Search Implementation for administrator and volunteer 
+5. Proposing new enhancements and created issues of the same
+6. Implementation of volunteer search on the basis of event and job.
+7.  Worked on tests implementation
+8. Discussion and finalizing VMS PORTal Api
+9. Submitted PR for css enhancements
+10. Written tests for detail view and description fields PR
+
+**What issues or roadblocks have you encountered this week?**<br>
+1.Merge issues due to a wrong commit in branch
+2. Existing tests are failing
+
+**Have they been resolved, and if so, how?**
+
+No
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+For merge issues, we had discussion but couldn't conclude anything.
+Tests are still failing
+
+**Is further assistance necessary to resolve existing issues?**
+
+Yes
+
+**What do you plan to accomplish next week?**
+
+1. VMS POrtal Api
+2. Tests for validatoion of organization 
+3. Tests for reporting functionality
+4. Blog for the week
+5. Plan 1:1 meetings
+6. Attend Gsoc happy hrs session
+7. Attend weekly meeting
+8. Report new issues and review existing PRs
+9. Writing tests for the PRs 
+
+**How does your progress compare to your project schedule?**
+
+On Time
+
