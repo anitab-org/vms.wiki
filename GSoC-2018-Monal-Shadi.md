@@ -442,3 +442,49 @@ Yes.
 In time.
 
 ***
+
+### Weekly Status Report for Week 8 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Sent PR for documenting automated testing in VMS [#782](https://github.com/systers/vms/pull/782)
+1. Start with python standardization guidelines with Fon.
+1. Write blog for week 7.
+1. Attended Community Open session.
+1. Attended VMS weekly meeting.
+1. Attend GSoC Happy Hour.
+1. Attend Infra web weekly meeting.
+1. Updated PRs with requested changes.
+1. Sent PR(s) for bugs in existing code of VMS.
+1. Help Anjali with tests
+
+**What issues or roadblocks have you encountered this week?**
+
+None.
+ 
+**Have they been resolved, and if so, how?**
+
+The previous blocker of resume upload has been documented.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+No.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Send PRs for bugs in VMS.
+1. Work on postorius to get it in sync with original repo and follow Systers Open Source standards.
+1. Write blog for week 8.
+1. Update wiki report for week 9.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time.
+
+***
