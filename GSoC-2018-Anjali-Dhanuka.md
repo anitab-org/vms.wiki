@@ -243,7 +243,7 @@ N/A
 
 On Time
 
-### Weekly Status Report for Week 9(Coding Period - Sixth Week)
+### Weekly Status Report for Week 9
 **What have you accomplished this week (list specific items accomplished)?**
 
 1. Blog for fifth week
@@ -286,7 +286,7 @@ N/A
 
 On Time
 
-### Weekly Status Report for Week 9(Coding Period - Sixth Week)
+### Weekly Status Report for Week 9
 **What have you accomplished this week (list specific items accomplished)?**
 1. Blog for sixth week
 2. Attended weekly meeting
@@ -326,7 +326,7 @@ N/A
 
 Lagging behind
 
-### Weekly Status Report for Week 9(Coding Period - Sixth Week)
+### Weekly Status Report for Week 9
 **What have you accomplished this week (list specific items accomplished)?**
 
 1. Blog for fifth week
