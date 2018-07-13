@@ -488,3 +488,52 @@ No.
 In time.
 
 ***
+
+### Weekly Status Report for Week 9 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Sent PR for updating Systers postorius fork with mailman project. [postorius#25](https://github.com/systers/postorius/pull/25)
+1. Complete tutorial for automated testing as part of Documentation of automated testing in VMS.
+1. Document POM tests which are already present in other apps.
+1. Completed 50% work on [extra checks](https://github.com/systers/vms/issues/752) issue.
+1. Fix a few bugs in previous tests and code.
+1. Write blog for week 8.
+1. Attended Community Open session.
+1. Attended VMS weekly meeting.
+1. Attend GSoC Happy Hour.
+1. Attend Infra web weekly meeting.
+1. Updated PRs with requested changes.
+
+**What issues or roadblocks have you encountered this week?**
+
+Waiting for this [PR](https://github.com/systers/postorius/pull/25) to get merged so the follow-up PR can be sent.
+ 
+**Have they been resolved, and if so, how?**
+
+No.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes I have reminded my mentors to review them asap.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Send PRs for bugs in VMS.
+1. Update unit tests to have check on all fields using `full_clean`
+1. Complete extra checks issue.
+1. Start python standardization documentation as decided by admins.
+1. Write blog for week 9.
+1. Update wiki report for week 10.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+A little behind schedule.
+
+***
