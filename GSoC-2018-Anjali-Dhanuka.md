@@ -478,7 +478,7 @@ On Time
 1. Blog for 13th week
 2. Attended weekly meeting
 3. 1:1 with Abhishek, 1:1 with Nida
-4. Shift Edit Request Implementation  
+4. Shift Edit Request Implementation with tests 
 5. Portal Api communication post metgod implementation
 6. Tests for Password confirmation
 7.  Updated existing PRs and getting them merged.
