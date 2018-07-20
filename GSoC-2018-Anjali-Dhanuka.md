@@ -202,7 +202,7 @@ On Time
 ### Weekly Status Report for Week 8(Coding Period - Fifth Week)
 **What have you accomplished this week (list specific items accomplished)?**
 
-1. Blog for fourth week
+1. Blog for seventh week
 2. Added description field in events
 3. Demo for phase 1
 4. Reviewed Monal's PRs
@@ -246,7 +246,7 @@ On Time
 ### Weekly Status Report for Week 9
 **What have you accomplished this week (list specific items accomplished)?**
 
-1. Blog for fifth week
+1. Blog for eighth week
 2. Creation and confirmation of reports implemented
 3. Viewing of old reports added for administrator
 4. Reviewed Monal's PRs
@@ -286,9 +286,9 @@ N/A
 
 On Time
 
-### Weekly Status Report for Week 9
+### Weekly Status Report for Week 10
 **What have you accomplished this week (list specific items accomplished)?**
-1. Blog for sixth week
+1. Blog for ninth week
 2. Attended weekly meeting
 3. 1:1 with Kamakshi, 1:1 with Ayush
 4. Added newcomer issues
@@ -326,10 +326,10 @@ N/A
 
 Lagging behind
 
-### Weekly Status Report for Week 9
+### Weekly Status Report for Week 11
 **What have you accomplished this week (list specific items accomplished)?**
 
-1. Blog for fifth week
+1. Blog for tenth week
 2. Creation and confirmation of reports implemented
 3. Viewing of old reports added for administrator
 4. Reviewed Monal's PRs
@@ -369,9 +369,9 @@ N/A
 
 On Time
 
-### Weekly Status Report for Week 10(Coding Period - Sixth Week)
+### Weekly Status Report for Week 12
 **What have you accomplished this week (list specific items accomplished)?**
-1. Blog for 9th week
+1. Blog for 11th week
 2. Attended weekly meeting
 3. 1:1 with Kamakshi, 1:1 with Abhishek
 4. Event, Job Search Implementation for administrator and volunteer 
@@ -415,9 +415,9 @@ Yes
 
 On Time
 
-### Weekly Status Report for Week 11
+### Weekly Status Report for Week 13
 **What have you accomplished this week (list specific items accomplished)?**
-1. Blog for 10th week
+1. Blog for 11th week
 2. Attended weekly meeting
 3. 1:1 with Kamakshi, 1:1 with May
 4. Added log hours constraint,upcoming shifts bugs resolve  
@@ -446,6 +446,62 @@ N/A
 1. Logging request implementation
 2. Writing tests for existing PRs
 3. Email for reports to volunteers
+4. Blog for the week
+5. Plan 1:1 meetings
+6. Attend Gsoc happy hrs session
+7. Attend weekly meeting
+8. Report new issues and review existing PRs
+9. Migrate from session based to auth based
+
+**How does your progress compare to your project schedule?**
+
+Slightly lagging
+
+**What do you plan to accomplish next week?**
+
+1. VMS POrtal Api
+2. Tests for validation of organization 
+3. Tests for reporting functionality
+4. Blog for the week
+5. Plan 1:1 meetings
+6. Attend Gsoc happy hrs session
+7. Attend weekly meeting
+8. Report new issues and review existing PRs
+9. Writing tests for the PRs 
+
+**How does your progress compare to your project schedule?**
+
+On Time
+
+### Weekly Status Report for Week 14
+**What have you accomplished this week (list specific items accomplished)?**
+1. Blog for 13th week
+2. Attended weekly meeting
+3. 1:1 with Abhishek, 1:1 with Nida
+4. Shift Edit Request Implementation  
+5. Portal Api communication post metgod implementation
+6. Tests for Password confirmation
+7.  Updated existing PRs and getting them merged.
+8. Proposed new features and issues
+
+**What issues or roadblocks have you encountered this week?**<br>
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. UI updation
+2. Writing tests for some PRs
+3. Report PDF email implementation
 4. Blog for the week
 5. Plan 1:1 meetings
 6. Attend Gsoc happy hrs session
