@@ -512,3 +512,42 @@ N/A
 **How does your progress compare to your project schedule?**
 
 Slightly lagging
+
+### Weekly Status Report for Week 15
+**What have you accomplished this week (list specific items accomplished)?**
+1. Blog for 14th week
+2. Attended weekly meeting
+3. Vola API implementation with tests
+4. Report PDF implementation with tests
+5. Tests for validation of organization
+6.  Updated existing PRs and getting them merged.
+7. Proposed new features and issues
+
+**What issues or roadblocks have you encountered this week?**<br>
+N/A
+
+**Have they been resolved, and if so, how?**
+N/A
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+N/A
+
+**Is further assistance necessary to resolve existing issues?**
+
+N/A
+
+**What do you plan to accomplish next week?**
+
+1. UI updation
+2. Fixing tests for some old PRs
+3. Documentation of Vola API
+4. Blog for the week
+5. Plan 1:1 meetings
+6. Attend Gsoc happy hrs session
+7. Attend weekly meeting
+8. Report new issues and review existing PRs
+9. Auto Deployment
+
+**How does your progress compare to your project schedule?**
+
+Slightly lagging
