@@ -627,3 +627,137 @@ None
 In time
 
 ***
+
+### Weekly Status Report for Week 10 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Sent PR for administrator model tests
+1. Sent PR for increasing ID values in existing tests.
+1. Sent PR for checks for extra field in all apps.
+1. Sent PR for full clean checks for all fields in all apps.
+1. Fix a few bugs in previous tests and code.
+1. Write blog for week 9.
+1. Attended VMS weekly meeting.
+1. Attend Infra web weekly meeting.
+1. Updated PRs with requested changes.
+
+**What issues or roadblocks have you encountered this week?**
+
+Waiting for this [PR](https://github.com/systers/postorius/pull/25) to get merged so the follow-up PR can be sent.
+ 
+**Have they been resolved, and if so, how?**
+
+No.
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes I have reminded my mentors to review them asap.
+
+**Is further assistance necessary to resolve existing issues?**
+
+No.
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Complete python guidelines docs.
+1. Fix existing bugs in vms.
+1. Write blog for week 10.
+1. Update wiki report for week 11.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time
+
+***
+### Weekly Status Report for Week 11 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Sent PR for updating postorius repo with systers standards.
+1. Completed python guideline docs.
+1. Completed changes in old PRs.
+1. Review PRs of fellow students.
+1. Fix a few bugs in previous tests and code.
+1. Write blog for week 10.
+1. Attended VMS weekly meeting.
+1. Attend Infra web weekly meeting.
+1. Attend mentor student meeting.
+1. Updated PRs with requested changes.
+
+**What issues or roadblocks have you encountered this week?**
+
+None.
+ 
+**Have they been resolved, and if so, how?**
+
+None
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+Yes I have reminded my mentors to review them asap.
+
+**Is further assistance necessary to resolve existing issues?**
+
+None
+
+**What do you plan to accomplish next week?**
+
+1. Get more issues assigned for next week.
+1. Complete flake8 changes in VMS
+1. Complete line ending changes in VMS.
+1. Write blog for week 11.
+1. Update wiki report for week 12.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time
+
+***
+### Weekly Status Report for Week 12 (Coding Phase)
+
+**What have you accomplished this week (list specific items accomplished)?**
+
+1. Sent PR to make VMS code follow flake8 rules. (date was extended to saturday)
+1. Sent PR to change line ending in VMS from CRLF to LF. (date was extended to saturday)
+1. Sent PR to fix bugs in existing code and previous tests.
+1. Partially completed migration of python guidelines from docs to markdown.
+1. Write blog for week 11.
+1. Attended VMS weekly meeting.
+1. Attend Infra web weekly meeting.
+1. Attend mentor student meeting.
+1. Updated PRs with requested changes.
+
+**What issues or roadblocks have you encountered this week?**
+
+None.
+ 
+**Have they been resolved, and if so, how?**
+
+None
+
+**Do any of the issues or roadblocks still exist and what steps have been taken to resolve them?**
+
+None.
+
+**Is further assistance necessary to resolve existing issues?**
+
+None
+
+**What do you plan to accomplish next week?**
+
+1. Send PR for migration of python guideline docs to markdown.
+1. Send PR for migrating from use of lists to dictionaries in VMS.
+1. Send PR for two bugs identified in VMS.
+1. Write blog for week 12.
+1. Update wiki report for week 13.
+1. Attend weekly meetings.
+
+**How does your progress compare to your project schedule?**
+
+In time
+
+***
