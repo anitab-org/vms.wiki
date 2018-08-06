@@ -5,14 +5,8 @@
 * How to Contribute
 
 **Documentation**
+* Project Requirements
+* [Installation Guide](https://github.com/systers/vms/blob/develop/docs/Installation_Guide.md)
 
-Project Requirements
-Setup and Install
-Database Design
-Backend Documentation
-App Documentation
-Commit Message Style Guide
-GSoC Students
+**GSoC Students**
 
-2018 - Isabel Costa
-GSoC All Final Reports
