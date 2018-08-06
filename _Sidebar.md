@@ -2,7 +2,7 @@
 * [Home](https://github.com/systers/vms/wiki)<br>
 * [About Systers](http://systers.io/)
 * [Getting Started](https://github.com/systers/vms/wiki/How-I-got-started-with-VMS-:-GCI'15:-Sara)
-* How to Contribute
+* [How to Contribute](http://systers.io/open-source-workflow)
 
 **Documentation**
 * [Project Requirements](https://github.com/systers/vms/blob/develop/docs/Systers_GSoC14_VMS_Requirements.pdf)
