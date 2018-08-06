@@ -2,7 +2,7 @@
 * [Home](https://github.com/systers/vms/wiki)<br>
 * [About Systers](http://systers.io/)
 
-## Documentation
+### Documentation
 
 Project Requirements
 Setup and Install
