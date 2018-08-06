@@ -5,7 +5,7 @@
 * How to Contribute
 
 **Documentation**
-* Project Requirements
+* [Project Requirements](https://github.com/systers/vms/blob/develop/docs/Systers_GSoC14_VMS_Requirements.pdf)
 * [Installation Guide](https://github.com/systers/vms/blob/develop/docs/Installation_Guide.md)
 
 **GSoC Students**
