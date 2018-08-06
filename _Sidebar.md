@@ -1,7 +1,7 @@
-Home
-About Systers
-Getting Started
-How to Contribute
+# VMS 
+[Home](https://github.com/systers/vms/wiki)
+[About Systers](http://systers.io/)
+
 Documentation
 
 Project Requirements
