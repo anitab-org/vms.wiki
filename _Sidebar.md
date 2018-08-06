@@ -1,7 +1,7 @@
 # VMS 
 * [Home](https://github.com/systers/vms/wiki)<br>
 * [About Systers](http://systers.io/)
-* Getting Started
+* [Getting Started](https://github.com/systers/vms/wiki/How-I-got-started-with-VMS-:-GCI'15:-Sara)
 * How to Contribute
 
 **Documentation**
