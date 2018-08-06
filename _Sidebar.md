@@ -1,8 +1,10 @@
 # VMS 
 * [Home](https://github.com/systers/vms/wiki)<br>
 * [About Systers](http://systers.io/)
+* Getting Started
+* How to Contribute
 
-### Documentation
+**Documentation**
 
 Project Requirements
 Setup and Install
