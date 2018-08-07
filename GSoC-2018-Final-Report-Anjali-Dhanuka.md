@@ -8,7 +8,7 @@ The Volunteer Management System (VMS) will be useful for volunteer coordinators,
 * Testing: Selenium
 * Integrations: Portal API
 
-### Project Goals
+### Accomplishments
 * Migrate to Python 3.6 and Django 1.11
 * Implementation of dropdown dependent list in location
 * Email Authentication
