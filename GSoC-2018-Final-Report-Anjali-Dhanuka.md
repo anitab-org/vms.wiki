@@ -8,6 +8,14 @@ The Volunteer Management System (VMS) will be useful for volunteer coordinators,
 * Testing: Selenium
 * Integrations: Portal API
 
+### Project Goals
+* It needed a complete upgradation of the Django version as well as the UI.
+* An API to send the event data to Vola App
+* Reporting Functionality implementation 
+* Using Portal API data to provide events for volunteers 
+* Other enhancements including email confirmation, improvement in code, password reset, validation of location, organizations, notification implementation
+* Search Filters implementation on events, jobs, volunteers
+
 ### Accomplishments
 * Migrate to Python 3.6 and Django 1.11
 * Implementation of dropdown dependent list in location
