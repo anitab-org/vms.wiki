@@ -552,17 +552,17 @@ N/A
 
 Slightly lagging
 
-### Weekly Status Report for Week 15
+### Weekly Status Report for Week 16
 **What have you accomplished this week (list specific items accomplished)?**
 1. Blog for 15th week
 2. Attended weekly meeting
 3. Vola API documentation
-4. UI updation
-5. Tests for all the open PRs
-6. Worked on Auto Deployment
-7. Updated existing PRs and getting them merged.
-8. Revamping completed shifts and manage shifts pages
-9. Clenaing the repo by closing issues.
+4. Past events set as non editable 
+5. Implementation of regex checks in passwords
+6. Organization name updation in sign up form
+7. Updated existing PRs and getting them merged
+8. Cleaning the repo by closing issues and PR.
+9. Demo
 
 **What issues or roadblocks have you encountered this week?**<br>
 N/A
@@ -578,11 +578,9 @@ N/A
 N/A
 
 **What do you plan to accomplish next week?**
-
-1. Documentation
-2. Auto Deployment
+N/A
 
 
 **How does your progress compare to your project schedule?**
 
-On Time
+Before Time
