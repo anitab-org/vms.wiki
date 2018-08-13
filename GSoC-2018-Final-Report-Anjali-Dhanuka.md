@@ -17,29 +17,39 @@ The Volunteer Management System (VMS) will be useful for volunteer coordinators,
 * Search Filters implementation on events, jobs, volunteers
 
 ### Accomplishments
-* Migrate to Python 3.6 and Django 1.11
-* Implementation of dropdown dependent list in location
-* Email Authentication
-* Implementation of Password Reset, password change Functionality
-* Validation of organizations
-* Added description field for events
-* Notification for volunteers
-* Update JavaScript according to standards
-* Implementing Class based views for Authentication App
-* Implementation of Reporting Functionality
-* Portal API communication implementation
-* Event  and job Search Implementation for Volunteers, admins
-* Volunteer Search Implementation for administrators on the basis of event and job
-* Password Authentication while sign-up
-* Event Detail View 
-* UI upgradation
-* Revamping shifts for volunteers and administrators
-* Improvement in CSS coding standards by replacing nbsp with padding 
-* Edit Request for volunteers
-* Organization name updation in sign-up forms
-* Non editable past events
-* Wiki Side Bar update
-* Hide textbox for resume link when file is uploaded
+Migrate to Python 3.6 and Django 1.11
+Vola API implementation
+Portal API communication implementation
+Implementation of Reporting Functionality
+Validation of organizations
+Edit Request Manager for logged shifts
+Shift Filters for logged, unlogged and reported shifts
+Search Filters for events and jobs for admins and volunteers
+Validation of location dependent dropdown list implementation
+UI upgradation
+Notification for volunteers
+Assignment of shift
+Cancellation of shift
+Rejection of submitted report
+Approval of submitted report with the PDF of the same.
+Editing of logged hours by admins upon an edit request.
+Volunteer Search Implementation for administrators on the basis of event and job
+Implementation of Password Reset, password change Functionality
+Email Authentication
+Update JavaScript according to standards
+Implementing Class based views for Authentication App
+Added description field for events
+Event Detail View
+Sign up allowed with empty organization database
+Improvement in CSS coding standards by replacing nbsp with padding 
+Upcoming shifts filter
+Password Regex Checks in sign up
+Past events set to non editable
+Wiki SideBar update
+Hide textbox for resume link when file is uploaded
+Home Page updation with removal of broken links 
+Database models doc updation
+Password Authentication while sign-up
 
 **Find my work [here](https://github.com/systers/vms/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Aanjali-dhanuka+is%3Aclosed+base%3Agsoc18-code)**<br>
 **Weekly Reports [here](https://github.com/systers/vms/wiki/GSoC-2018-Anjali-Dhanuka)**
