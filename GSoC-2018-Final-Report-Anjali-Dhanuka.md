@@ -59,7 +59,7 @@ In addition to the above features, I would recommend the following features to e
 * Switch to Event based structure from shift based
 * Various other social logins - Github, Twitter, LinkedIn 
 
-Challenges
+### Challenges
 * Work dependency
 * First Remote working experience
 
