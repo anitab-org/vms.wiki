@@ -60,6 +60,10 @@ In addition to the above features, I would recommend the following features to e
 * Various other social logins - Github, Twitter, LinkedIn 
 
 Challenges
+* Work dependency
+* First Remote working experience
+
+
 
 
 
