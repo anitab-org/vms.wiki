@@ -52,8 +52,8 @@ The Volunteer Management System (VMS) will be useful for volunteer coordinators,
 * Password Authentication while sign-up
 
 **Find my work [here](https://github.com/systers/vms/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3Aanjali-dhanuka+is%3Aclosed+base%3Agsoc18-code)**<br>
-**Weekly Reports [here](https://github.com/systers/vms/wiki/GSoC-2018-Anjali-Dhanuka)**
-Blogs [here](https://medium.com/@anjalidhanuka99)
+**Weekly Reports [here](https://github.com/systers/vms/wiki/GSoC-2018-Anjali-Dhanuka)**<br>
+**Blogs [here](https://medium.com/@anjalidhanuka99)**
 
 In addition to the above features, I would recommend the following features to enhance the project in future.
 * Porting to Django 2.0
