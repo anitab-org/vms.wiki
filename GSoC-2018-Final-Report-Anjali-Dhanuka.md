@@ -28,11 +28,11 @@ The Volunteer Management System (VMS) will be useful for volunteer coordinators,
 * Validation of location dependent dropdown list implementation
 * UI upgradation
 * Notification for volunteers
-* * Assignment of shift
-* * Cancellation of shift
-* * Rejection of submitted report
-* * Approval of submitted report with the PDF of the same.
-* * Editing of logged hours by admins upon an edit request.
+     * Assignment of shift
+     * Cancellation of shift
+     * Rejection of submitted report
+     * Approval of submitted report with the PDF of the same.
+     * Editing of logged hours by admins upon an edit request.
 * Volunteer Search Implementation for administrators on the basis of event and job
 * Implementation of Password Reset, password change Functionality
 * Email Authentication
