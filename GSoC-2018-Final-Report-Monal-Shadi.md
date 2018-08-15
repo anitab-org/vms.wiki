@@ -19,7 +19,7 @@ Infrastructure and Automation Web aimed at automating processes of Systers Open 
 1.  Initiating automated builds in green stage.
 2.  Integration of selenium on automated build.
 3.  Setup and configuration of geckodriver on the same to make selenium work.
-4.  Increasing test coverage to 97% with introduction of 270+ test cases.
+4.  Increasing test coverage to from initial 42% to stable 97% with introduction of 270+ test cases.
 5.  Testing all fields be it mandatory or non-mandatory as per models.
 6.  Headless execution of automated tests by default.
 7.  Using high values for invalid IDs for cases needing such IDs.
@@ -70,4 +70,4 @@ These are all the documentation which was made during GSoC, might be needed in f
 5. Script for changing the line endings from CRLF to LF: [link](https://gist.github.com/Monal5031/85b94de036369e0676e8e5b1646cef6d)
 6. Automated testing design document: [link](https://github.com/systers/vms/blob/develop/aut_docs/Design_Document.md)
 7. Automated testing failing tests: [link](https://github.com/systers/vms/blob/develop/aut_docs/Documented_Failures.md)
-8. Autoamted testing tutorial: [link](https://github.com/systers/vms/blob/develop/aut_docs/Tutorial.md)
+8. Automated testing tutorial: [link](https://github.com/systers/vms/blob/develop/aut_docs/Tutorial.md)
