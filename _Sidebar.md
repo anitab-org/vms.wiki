@@ -5,6 +5,7 @@
 * [Getting Started](https://github.com/systers/systers.github.io/labels/First%20Timers%20Only)
 * [Getting Started with GCI](https://github.com/systers/vms/wiki/How-I-got-started-with-VMS-:-GCI'15:-Sara)
 * [How to Contribute](http://systers.io/open-source-workflow)
+    * [Commit Message Style Guide](Commit-Message-Style-Guide)
 
 **Documentation**
 
